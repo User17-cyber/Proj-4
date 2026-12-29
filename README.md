@@ -68,3 +68,7 @@ To check pacing after tweaking numbers in `js/core.js`:
 node tools/simulate.js 45        # 45 minutes of play from a fresh start
 node tools/simulate.js 45 100    # the same, starting with 100 golden sprinkles
 ```
+
+## Also in this repository
+
+[BLACK ICE](black-ice/README.md) is a separate game: a story-driven first-person thriller set in 1983. Run it with `node serve.js` from the `black-ice` folder.
