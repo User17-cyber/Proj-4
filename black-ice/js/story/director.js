@@ -26,7 +26,7 @@ export class Director {
   *say(ids, gap = .35) { for (const id of [].concat(ids)) { yield () => this.talkT <= 0; const d = this.g.audio.say(id, this.mouth(id), LINES[id][2]); this.talkT = d + gap; this.g.ui.sub(id, d + .25); const a = LINES[id][0] === 'quen' ? this.quen : LINES[id][0] === 'tavik' ? this.tavik : null; if (a) a.h.talk = d; yield d; } yield gap; }
   tell(...ids) { this.run(function* () { yield* this.say(ids); }); }
   once(k, f) { if (this.flags[k]) return false; this.flags[k] = true; f?.call(this); return true; }
-  hint(k, d = 6) { this.once('h_' + k, () => this.g.ui.toast(HINTS[k], d)); }
+  hint(k, d = 6) { this.once('h_' + k, () => this.g.ui.toast(HINTS[k].replace(/\{(\w+)\}/g, (_, a) => this.g.input.name(a)), d)); }
   goal(k, quiet) { this.objId = k; this.objective = OBJECTIVES[k]; this.g.ui.objective(this.objective, quiet); if (!quiet) this.g.audio.play('chime', { vol: .16, wet: 0, jitter: 0 }); }
   go(stage, goal = stage) { this.stage = stage; if (goal) this.goal(goal); }
   at(s) { return STAGES.indexOf(this.stage) >= STAGES.indexOf(s); }

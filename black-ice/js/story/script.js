@@ -110,5 +110,5 @@ export const ENDINGS = {
 };
 export const FAILS = { shot: 'You were shot down in the snow. The recording stayed where it was.', time: 'Six o’clock. Eleven tracks. Nobody was there to say what they were.', cold: '' };
 export const HINTS = {
-  move: 'W A S D to move · Mouse to look · E to interact', sprint: 'Hold Shift to sprint · C to crouch and move quietly', gate: 'Stay low, keep out of the light. From behind, hold E to put a guard to sleep.', torch: 'F for the flashlight. They can see it too.', gun: 'Left mouse to fire · Right mouse to aim · R to reload', med: 'H to use a field dressing', swap: '1 pistol · 2 carbine', time: 'The exercise starts at 06:00',
+  move: '{fwd} {left} {back} {right} to move · Mouse to look · {use} to interact', sprint: 'Hold {sprint} to sprint · {crouch} to crouch and move quietly', gate: 'Stay low, keep out of the light. From behind, hold {use} to put a guard to sleep.', torch: '{torch} for the flashlight. They can see it too.', gun: '{fire} to fire · {aim} to aim · {reload} to reload', med: '{med} to use a field dressing', swap: '{w1} pistol · {w2} carbine', time: 'The exercise starts at 06:00',
 };

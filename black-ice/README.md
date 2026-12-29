@@ -17,6 +17,8 @@ Then open <http://localhost:8083>. `python3 -m http.server 8083` in the same fol
 
 ## Controls
 
+These are the defaults. Change any of them, including the mouse buttons, under **Controls** on the title screen or pause menu. Each action can have two keys, and your choices are saved in the browser. Esc always pauses.
+
 | Key | Action |
 |---|---|
 | W A S D, mouse | Move, look |

@@ -59,7 +59,8 @@ h2 { font-weight: 600; font-size: 2.6em; line-height: 1.05; margin-bottom: .5em;
 .row output { color: var(--dim); font-variant-numeric: tabular-nums; }
 input[type=range] { accent-color: var(--lamp); width: 100%; height: 1.8em; } select { background: #101a22; border: 1.5px solid var(--line); border-radius: 4px; padding: .35em .5em; } input[type=checkbox] { width: 1.3em; height: 1.3em; accent-color: var(--lamp); }
 :is(input, select):focus-visible { outline: 2px solid var(--lamp); outline-offset: 2px; }
-.keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(17em, 1fr)); gap: .5em 2.4em; max-width: 62em; font-size: 1.15em; } .keys div { display: flex; gap: .7em; align-items: center; } .keys .key { font-size: .92em; }
+.keys { display: grid; grid-template-columns: repeat(auto-fit, minmax(21em, 1fr)); gap: .35em 3em; max-width: 58em; font-size: 1.15em; } .keys div { display: grid; grid-template-columns: 1fr 6.4em 6.4em; gap: .45em; align-items: center; } .keys .key { font-size: .95em; cursor: pointer; border-color: var(--line); white-space: nowrap; } .keys .key:hover, .keys .key:focus-visible { border-color: var(--lamp); outline: none; } .keys .key.wait { background: var(--lamp); border-color: var(--lamp); color: var(--night); } .keys .none span { color: var(--alert); }
+.say { color: var(--lamp); font-size: 1.15em; min-height: 1.4em; margin-bottom: .6em; }
 .prose { max-width: 40em; font-size: 1.2em; color: #cbd6dc; } .prose p { margin-bottom: .8em; }
 .foot { margin-top: 1.8em; display: flex; gap: .8em; }
 #load { align-items: flex-start; justify-content: flex-end; z-index: 5; } #load div { width: min(26em, 70vw); height: 2px; background: var(--line); margin-top: 1em; } #load i { display: block; height: 100%; background: var(--lamp); transform-origin: 0 0; transform: scaleX(0); } #load p { color: var(--dim); font-size: 1.15em; }
